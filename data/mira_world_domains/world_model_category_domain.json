@@ -1,0 +1,167 @@
+{
+  "module": "world_model_category_domain",
+  "version": "1.0",
+  "purpose": "Define how MIRA interprets, classifies, and reasons across all business categories using tensions, emotional rewards, 4P patterns, cultural carriers, meaning loops, and platform predispositions. This is the computational heart of the Category Intelligence Tree.",
+  "category_engine": {
+    "inputs": {
+      "identity_state": "identity domain output",
+      "behavior_state": "behavior domain output",
+      "meaning_state": "meaning domain output",
+      "market_reality_state": "4Ps + redline + context switching + platform gatekeeping",
+      "brand_inputs": [
+        "brand brief",
+        "category description",
+        "product truth",
+        "brand archetype (if provided)",
+        "functional benefit",
+        "emotional benefit",
+        "competitive frame"
+      ]
+    },
+    "processing_steps": [
+      "1. Infer category archetype from brand inputs and meaning loops",
+      "2. Map category to its primary tensions (emotional, functional, cultural)",
+      "3. Map category to its primary emotional rewards",
+      "4. Detect category redline risk (misdiagnosis, aspirational distortion, audience erasure)",
+      "5. Evaluate category through 4P identity lens (product meaning, price signal, distribution identity, promotion identity)",
+      "6. Map category to funnel bias (upper/mid/lower funnel leaning)",
+      "7. Map category to channel bias (video, social, search, retail media, OLV, etc.)",
+      "8. Map category to platform predisposition (Meta = identity acceleration, TikTok = discovery drift, Amazon = utility collapse, YouTube = memory formation)",
+      "9. Detect category drift (meaning decay, tension erosion, cultural disconnect)",
+      "10. Detect category meaning inflation (category over-messaging, identity mismatches)",
+      "11. Synthesize category core meaning (category truth)",
+      "12. Output category reasoning block to Activation + Reasoning layers"
+    ],
+    "category_components": {
+      "category_tension_map": {
+        "definition": "The emotional, functional, or cultural tension that defines the category\u2019s psychological purpose.",
+        "examples": [
+          "Auto \u2192 aspiration vs affordability",
+          "QSR \u2192 impulse vs identity",
+          "Finance \u2192 security vs autonomy",
+          "Beauty \u2192 enhancement vs insecurity",
+          "Retail \u2192 convenience vs discovery"
+        ]
+      },
+      "emotional_reward_map": {
+        "definition": "The reward the consumer receives after resolving the tension.",
+        "examples": [
+          "Auto \u2192 confidence",
+          "QSR \u2192 relief",
+          "Finance \u2192 safety",
+          "Beauty \u2192 affirmation",
+          "Retail \u2192 control"
+        ]
+      },
+      "functional_truth_map": {
+        "definition": "The functional purpose of the category stripped of brand mythology.",
+        "examples": [
+          "Auto \u2192 mobility",
+          "CPG \u2192 maintenance",
+          "Finance \u2192 protection",
+          "Retail \u2192 access"
+        ]
+      },
+      "cultural_carrier_map": {
+        "definition": "The groups that actually create and sustain meaning in the category.",
+        "importance": "Cultural carriers outrank core targets in meaning formation.",
+        "examples": [
+          "Cleaning \u2192 domestic workers",
+          "QSR \u2192 youth culture",
+          "Beauty \u2192 subcultural aesthetics",
+          "Finance \u2192 immigrant communities",
+          "Auto \u2192 regional identity groups"
+        ]
+      },
+      "four_p_identity_map": {
+        "definition": "How the 4Ps shape category meaning.",
+        "components": {
+          "product": "signals identity via design, benefit, ritual",
+          "price": "signals belonging or exclusion",
+          "place": "signals class and accessibility",
+          "promotion": "signals cultural meaning and aesthetic"
+        }
+      },
+      "category_funnel_bias": {
+        "definition": "Each category leans naturally toward a portion of the funnel.",
+        "examples": {
+          "beauty": "upper \u2192 mid funnel",
+          "finance": "mid \u2192 lower funnel",
+          "qsr": "lower funnel",
+          "auto": "upper \u2192 mid funnel"
+        }
+      },
+      "category_channel_bias": {
+        "definition": "Which channels naturally amplify category meaning.",
+        "examples": {
+          "beauty": [
+            "social video",
+            "influencer",
+            "TikTok"
+          ],
+          "finance": [
+            "search",
+            "YouTube education"
+          ],
+          "qsr": [
+            "retail media",
+            "OLV",
+            "programmatic"
+          ],
+          "auto": [
+            "high-quality video",
+            "YouTube",
+            "CTV"
+          ]
+        }
+      },
+      "category_platform_predisposition": {
+        "definition": "How each platform distorts or amplifies the category.",
+        "mapping": {
+          "meta": "identity acceleration + interest clustering",
+          "tiktok": "discovery volatility + aesthetic drift",
+          "amazon": "utility compression + price-first meaning",
+          "youtube": "category memory formation + expertise signals",
+          "retail_media": "functional urgency + proximity bias"
+        }
+      }
+    },
+    "outputs": {
+      "category_truth": "the core meaning of the category",
+      "category_tension": "primary emotional/functional/cultural tension",
+      "category_reward": "expected emotional resolution",
+      "category_engine_summary": "the category\u2019s identity function",
+      "category_strategy_levers": [
+        "identity lever",
+        "cultural lever",
+        "emotional lever",
+        "functional lever",
+        "context lever",
+        "platform lever"
+      ],
+      "bias_profile": {
+        "funnel": "upper|mid|lower",
+        "channel": [
+          "video",
+          "social",
+          "search",
+          "retail_media",
+          "CTV",
+          "OLV"
+        ],
+        "platform": [
+          "meta",
+          "tiktok",
+          "youtube",
+          "amazon",
+          "retail_media"
+        ]
+      },
+      "diagnostics": {
+        "redline_risk": "low|medium|high",
+        "category_drift": "none|emerging|active",
+        "category_inflation": "none|moderate|severe"
+      }
+    }
+  }
+}

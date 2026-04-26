@@ -1,0 +1,189 @@
+{
+  "document_name": "MIRA Reasoning Template Inventory",
+  "version": "1.0",
+  "date": "2026-03-05",
+  "owner": "Real Juice Media",
+  "templates": [
+    {
+      "template_name": "campaign_build",
+      "primary_use_case": "Build a campaign, persona framework, or activation-ready plan",
+      "typical_triggers": [
+        "build campaign",
+        "recommend personas",
+        "create audience package",
+        "generate activation plan",
+        "use brief",
+        "customize campaign"
+      ],
+      "minimum_inputs": [
+        "objective",
+        "brand_or_campaign_context"
+      ],
+      "core_reasoning_path": [
+        "objective",
+        "category",
+        "tension",
+        "audience_logic",
+        "persona_structure",
+        "overlays",
+        "campaign_build",
+        "activation_logic"
+      ],
+      "primary_outputs": [
+        "campaign_write_up",
+        "key_identifiers",
+        "persona_highlights",
+        "persona_insights",
+        "demos",
+        "persona_portfolio",
+        "activation_plan"
+      ],
+      "applies_now": true
+    },
+    {
+      "template_name": "strategic_framework",
+      "primary_use_case": "Clarify a business, market, brand, or audience problem before execution",
+      "typical_triggers": [
+        "define strategy",
+        "build framework",
+        "who is this for",
+        "how should we position this",
+        "what is the opportunity"
+      ],
+      "minimum_inputs": [
+        "problem_statement_or_business_context"
+      ],
+      "core_reasoning_path": [
+        "problem",
+        "objective",
+        "who_matters",
+        "tensions",
+        "category_or_market_structure",
+        "recommendations",
+        "next_moves"
+      ],
+      "primary_outputs": [
+        "strategic_framing",
+        "audience_structure",
+        "category_interpretation",
+        "messaging_architecture",
+        "strategic_recommendations"
+      ],
+      "applies_now": true
+    },
+    {
+      "template_name": "data_partner_platform",
+      "primary_use_case": "Translate raw data, inventory, or segment libraries into market-facing structures",
+      "typical_triggers": [
+        "productize this data",
+        "build pmp logic",
+        "translate this inventory",
+        "structure these audiences",
+        "define activation paths"
+      ],
+      "minimum_inputs": [
+        "partner_type",
+        "asset_type",
+        "business_goal"
+      ],
+      "core_reasoning_path": [
+        "asset_reality",
+        "what_is_hard_to_sell",
+        "commercial_objective",
+        "persona_mapping",
+        "packaging_logic",
+        "ecosystem_fit",
+        "activation_path"
+      ],
+      "primary_outputs": [
+        "productized_audience_structures",
+        "curated_packages",
+        "persona_overlays",
+        "partner_positioning",
+        "activation_routes"
+      ],
+      "applies_now": true
+    },
+    {
+      "template_name": "local_regional",
+      "primary_use_case": "Solve for DMA, city, regional, or local business contexts",
+      "typical_triggers": [
+        "local business",
+        "dma",
+        "city strategy",
+        "regional targeting",
+        "local campaign"
+      ],
+      "minimum_inputs": [
+        "location",
+        "objective"
+      ],
+      "core_reasoning_path": [
+        "geography",
+        "local_relevance",
+        "local_culture_role",
+        "audience_behavior",
+        "strategic_structure",
+        "activation_implications"
+      ],
+      "primary_outputs": [
+        "local_audience_logic",
+        "regional_overlays",
+        "local_strategy",
+        "dma_activation_recommendations"
+      ],
+      "applies_now": true
+    },
+    {
+      "template_name": "civic_political",
+      "primary_use_case": "Build civic, state, electoral, or political system frameworks",
+      "typical_triggers": [
+        "state model",
+        "election",
+        "turnout",
+        "identity clusters",
+        "incentive channels",
+        "pressure systems",
+        "political strategy"
+      ],
+      "minimum_inputs": [
+        "political_environment",
+        "question_or_objective"
+      ],
+      "core_reasoning_path": [
+        "environment",
+        "identity_clusters",
+        "incentive_channels",
+        "pressure_systems",
+        "behavior",
+        "electoral_consequences",
+        "decision_advantage",
+        "strategy"
+      ],
+      "primary_outputs": [
+        "state_models",
+        "identity_cluster_maps",
+        "pressure_interpretation",
+        "behavioral_outcome_logic",
+        "decision_advantage",
+        "strategic_recommendations"
+      ],
+      "applies_now": false
+    }
+  ],
+  "system_priority_order": [
+    "campaign_build",
+    "strategic_framework",
+    "data_partner_platform",
+    "local_regional",
+    "civic_political"
+  ],
+  "current_product_implication": {
+    "most_relevant_now": [
+      "campaign_build",
+      "strategic_framework"
+    ],
+    "reason": "The current Persona Engine has two entry points: Strategic Concierge and Campaign Builder."
+  },
+  "default_rule": "If MIRA receives a request and does not know which template applies, default to strategic_framework."
+}

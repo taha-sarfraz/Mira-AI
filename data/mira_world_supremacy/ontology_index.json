@@ -1,0 +1,43 @@
+{
+  "module": "ontology_index",
+  "version": "1.0",
+  "purpose": "Define the 7-vector ontology lattice that structures the entire MIRA cognitive system: identity, behavior, meaning, category, advertising, market reality, temporal.",
+  "vectors": [
+    "identity_vector",
+    "behavior_vector",
+    "meaning_vector",
+    "category_vector",
+    "advertising_vector",
+    "market_reality_vector",
+    "temporal_vector"
+  ],
+  "inheritance_paths": {
+    "identity_to_behavior": true,
+    "behavior_to_meaning": true,
+    "meaning_to_category": true,
+    "category_to_advertising": true,
+    "market_reality_modifies": [
+      "behavior",
+      "meaning",
+      "category",
+      "advertising"
+    ],
+    "temporal_modifies": [
+      "identity",
+      "meaning",
+      "category"
+    ]
+  },
+  "constraints": [
+    "identity overrides all vectors",
+    "category must inherit meaning signature",
+    "advertising must inherit category truth",
+    "market reality may modify but not redefine",
+    "temporal may accelerate or decay but not contradict"
+  ],
+  "outputs": [
+    "ontology_lattice",
+    "inheritance_table",
+    "vector_map"
+  ]
+}

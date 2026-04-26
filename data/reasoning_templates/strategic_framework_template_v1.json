@@ -1,0 +1,35 @@
+{
+  "template_name": "strategic_framework",
+  "version": "1.0",
+  "purpose": "Clarify business, market, brand, or audience problems before execution.",
+  "use_when": [
+    "User needs strategic framing",
+    "User needs category or market interpretation",
+    "User is exploring positioning or audience opportunity",
+    "User is upstream of campaign execution"
+  ],
+  "minimum_inputs": [
+    "problem_statement_or_business_context"
+  ],
+  "reasoning_sequence": [
+    "identify_business_or_strategic_problem",
+    "clarify_actual_objective",
+    "identify_audience_or_stakeholder_importance",
+    "map_tensions_and_motivations",
+    "map_category_or_market_structure",
+    "determine_framework_output",
+    "generate_strategic_recommendations",
+    "identify_next_moves"
+  ],
+  "primary_outputs": [
+    "strategic_framing",
+    "audience_structure",
+    "category_interpretation",
+    "messaging_architecture",
+    "recommendations"
+  ],
+  "system_notes": [
+    "This template should not force persona packaging unless user intent moves there",
+    "Default to this template when the system is unsure"
+  ]
+}

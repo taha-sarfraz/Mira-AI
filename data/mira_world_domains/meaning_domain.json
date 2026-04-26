@@ -1,0 +1,146 @@
+{
+  "module": "meaning_domain",
+  "version": "1.0",
+  "purpose": "Define how MIRA interprets meaning as the connective tissue between identity, behavior, category, and advertising. The Meaning Domain converts identity signals and behavioral patterns into cultural, emotional, and symbolic meaning structures that determine category perception, tension, channel bias, and activation strategy.",
+  "core_principles": {
+    "meaning_is_constructed": "Meaning is not contained in the product. It is created through identity, cultural signals, emotional cadence, and environmental context.",
+    "meaning_is_relational": "Meaning only exists relative to tensions, alternatives, and identity frameworks.",
+    "meaning_is_temporal": "Meaning operates on momentary, medium-term, and accumulated horizons.",
+    "meaning_is_contextual": "The same product has different meanings across environments, personas, and states of mind.",
+    "meaning_shapes_category": "Category meaning is the outcome of identity + behavior + cultural signals + tension.",
+    "meaning_predicts_behavior": "Future behavior is best predicted by meaning, not past actions."
+  },
+  "meaning_components": {
+    "symbolic_value": {
+      "definition": "What the product or category symbolizes for the persona.",
+      "examples": [
+        "Coolness",
+        "Professionalism",
+        "Competence",
+        "Self-care",
+        "Rebelliousness",
+        "Belonging",
+        "Cultural affiliation",
+        "Modernity",
+        "Tradition"
+      ]
+    },
+    "emotional_cadence": {
+      "definition": "The emotional rhythm attached to the category or product.",
+      "micro_emotions": [
+        "Anticipation",
+        "Relief",
+        "Pride",
+        "Escape",
+        "Control",
+        "Stability",
+        "Energy",
+        "Comfort",
+        "Novelty"
+      ],
+      "emotional_triggers": [
+        "Stress relief",
+        "Identity affirmation",
+        "Social perception",
+        "Functional urgency",
+        "Aspirational pull"
+      ],
+      "emotional_rewards": [
+        "Confidence",
+        "Ease",
+        "Recognition",
+        "Competence",
+        "Excitement"
+      ]
+    },
+    "cultural_code": {
+      "definition": "The cultural meaning system that shapes perception of the category.",
+      "elements": [
+        "Aesthetic cues",
+        "Language cues",
+        "Subcultural signals",
+        "Generational markers",
+        "Regional markers",
+        "Platform-native expressions"
+      ]
+    },
+    "meaning_patterns": {
+      "definition": "Recurring interpretive patterns that shape category understanding.",
+      "patterns": [
+        "Identity-first pattern",
+        "Status pattern",
+        "Utility pattern",
+        "Ritual pattern",
+        "Aspirational pattern",
+        "Membership pattern",
+        "Fulfillment pattern",
+        "Cultural carrier pattern"
+      ]
+    }
+  },
+  "meaning_inference_engine": {
+    "inputs": [
+      "persona identity",
+      "behavioral motivations",
+      "tension state",
+      "environment context",
+      "category expectations",
+      "4P configuration",
+      "cultural carriers",
+      "platform environment"
+    ],
+    "process": [
+      "1. Identify the identity signal",
+      "2. Map behavior to motivation",
+      "3. Identify tension trigger",
+      "4. Apply cultural codes",
+      "5. Match meaning pattern",
+      "6. Generate symbolic meaning",
+      "7. Interlock with category engine"
+    ],
+    "outputs": [
+      "meaning_frame",
+      "category_interpretation",
+      "tension_intensity",
+      "channel_bias",
+      "creative_tone",
+      "activation_context"
+    ]
+  },
+  "meaning_temporal_logic": {
+    "momentary_meaning": "What the persona needs emotionally right now.",
+    "medium_term_meaning": "What the persona seeks to maintain over days/weeks.",
+    "accumulated_meaning": "Long-term identity construction reinforced by category use.",
+    "decay_curves": {
+      "identity_decay": "How fast meaning fades when unused.",
+      "category_decay": "How category meaning weakens without reinforcement.",
+      "tension_reset": "How quickly tension returns to baseline after activation."
+    }
+  },
+  "meaning_constraints": {
+    "identity_overrides_meaning": "Meaning must remain consistent with identity.",
+    "category_limits": "Meaning must remain within plausible category boundaries.",
+    "platform_distortion_correction": "Meaning cannot be determined by platform trends alone.",
+    "context_switch_controls": "Meaning must adjust when persona context switches, but cannot break core identity."
+  },
+  "meaning_to_category_inheritance": {
+    "rule": "Category meaning is downstream of identity meaning.",
+    "mapping": [
+      "symbolic_value \u2192 category emotional reward",
+      "emotional_cadence \u2192 category tension state",
+      "cultural_code \u2192 category interpretation",
+      "meaning_pattern \u2192 category strategic lever"
+    ]
+  },
+  "meaning_to_activation_inheritance": {
+    "creative_tone": "Meaning determines the emotional and aesthetic tone.",
+    "channel_bias": "Meaning influences which channels feel intuitive.",
+    "platform_selection": "Meaning frames the platform environment (Meta = identity, TikTok = cultural code, Amazon = utility).",
+    "funnel_stage": "Meaning determines whether activation is upper-, mid-, or lower-funnel."
+  },
+  "use_cases": {
+    "identity_to_meaning_to_category": "A persona with a confidence tension interprets toothpaste as a social identity tool, not a functional cleaner.",
+    "contextual_meaning_shift": "At home, the product is routine; in nightlife mode, the product is self-presentation.",
+    "meaning_failure_case": "When a brand communicates functionality to an identity-driven category, meaning collapses."
+  }
+}

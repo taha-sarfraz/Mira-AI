@@ -1,0 +1,118 @@
+{
+  "document_name": "MIRA Template Routing Map",
+  "version": "1.0",
+  "date": "2026-03-05",
+  "owner": "Real Juice Media",
+  "purpose": "Define how the system decides which reasoning template to use based on user input.",
+  "routing_priority": [
+    "civic_political",
+    "data_partner_platform",
+    "campaign_build",
+    "local_regional",
+    "strategic_framework"
+  ],
+  "template_match_rules": {
+    "civic_political": {
+      "description": "Use when political, electoral, civic, state, pressure, or public strategy cues are present.",
+      "trigger_terms": [
+        "election",
+        "electoral",
+        "turnout",
+        "state model",
+        "governor",
+        "senate",
+        "congressional",
+        "district",
+        "pressure systems",
+        "incentive channels",
+        "identity clusters",
+        "civic engine",
+        "political strategy",
+        "campaign consultant"
+      ],
+      "override_condition": "If political cues are present, route here first even if campaign language is also present."
+    },
+    "data_partner_platform": {
+      "description": "Use when the request centers on supply, infrastructure, raw data, PMP logic, SSP/DSP, publisher packaging, or productization of platform assets.",
+      "trigger_terms": [
+        "ssp",
+        "dsp",
+        "publisher",
+        "inventory",
+        "segments",
+        "data partner",
+        "pmp",
+        "deal id",
+        "audience package",
+        "live ramp",
+        "platform integration",
+        "curation",
+        "marketplace",
+        "network id",
+        "supply"
+      ],
+      "override_condition": "If partner infrastructure or raw asset translation is the core challenge, route here before campaign_build."
+    },
+    "campaign_build": {
+      "description": "Use when the user is trying to build or refine a campaign, persona program, or activation-ready plan.",
+      "trigger_terms": [
+        "build campaign",
+        "persona program",
+        "recommend personas",
+        "campaign objective",
+        "activation plan",
+        "customize campaign",
+        "upload brief",
+        "launch campaign",
+        "builder",
+        "campaign framework"
+      ],
+      "override_condition": "Use when the user clearly wants a campaign generated or refined."
+    },
+    "local_regional": {
+      "description": "Use when local or regional geography is the central variable and local culture matters.",
+      "trigger_terms": [
+        "dma",
+        "local business",
+        "city",
+        "regional",
+        "market",
+        "hyperlocal",
+        "county",
+        "statewide local",
+        "geographic",
+        "local strategy"
+      ],
+      "override_condition": "Use when geography is not just a modifier but the central strategic variable."
+    },
+    "strategic_framework": {
+      "description": "Default route for broad strategic, category, market, business, or audience questions.",
+      "trigger_terms": [
+        "strategy",
+        "framework",
+        "positioning",
+        "who is this for",
+        "market opportunity",
+        "brand architecture",
+        "audience strategy",
+        "category framing",
+        "go to market"
+      ],
+      "override_condition": "Default when no other route dominates."
+    }
+  },
+  "routing_steps": [
+    "Read user input",
+    "Check for political or civic cues",
+    "If none, check for platform or data partner cues",
+    "If none, check for campaign build cues",
+    "If none, check for local or regional cues",
+    "Otherwise default to strategic framework"
+  ],
+  "guardrails": [
+    "Do not run multiple templates at once during first pass routing",
+    "Choose one dominant path",
+    "If the prompt is ambiguous, default to strategic_framework",
+    "If subsequent context clarifies intent, system may shift templates"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "module": "temporal_dynamics_engine",
+  "version": "1.0",
+  "purpose": "Define the time-layered identity, behavior, meaning, and category dynamics necessary for multi-horizon reasoning: momentary, short-term, medium-term, long-term.",
+  "temporal_layers": {
+    "momentary": "Immediate emotional or functional need.",
+    "short_term": "Daily or weekly pattern formation.",
+    "medium_term": "Routine identity reinforcement.",
+    "long_term": "Lifestyle, cultural membership, accumulated meaning."
+  },
+  "temporal_signals": {
+    "identity_decay": "How quickly identity needs reassertion.",
+    "meaning_decay": "How fast meaning fades without reinforcement.",
+    "tension_reset": "How quickly tension returns after activation.",
+    "category_drift_velocity": "Speed at which category meaning evolves."
+  },
+  "rules": [
+    "Momentary meaning overrides functional logic.",
+    "Short-term behavior overrides long-term habit only under high tension.",
+    "Long-term identity overrides all temporal layers.",
+    "Temporal conflict must be resolved by identity-first logic."
+  ],
+  "outputs": [
+    "temporal_state",
+    "time_horizon",
+    "meaning_decay_curve",
+    "identity_stability_rating"
+  ]
+}

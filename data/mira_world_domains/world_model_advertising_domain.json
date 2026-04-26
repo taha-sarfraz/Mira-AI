@@ -1,0 +1,167 @@
+{
+  "module": "world_model_advertising_domain",
+  "version": "1.0",
+  "purpose": "Define how MIRA translates identity, behavior, meaning, and category truth into advertising strategy, creative posture, channel interpretation, platform alignment, and activation intent. This module defines the comprehensive 'advertising physics' MIRA uses before routing to the Activation Layer.",
+  "advertising_engine": {
+    "inputs": {
+      "identity_state": "Identity Domain output",
+      "behavior_state": "Behavior Domain output",
+      "meaning_state": "Meaning Domain output",
+      "category_state": "Category Domain output",
+      "market_reality_state": "4Ps, redline, persona switching, platform gatekeeping",
+      "brand_inputs": [
+        "brand brief",
+        "brand archetype (if provided)",
+        "messaging framework",
+        "visual identity cues",
+        "creative assets",
+        "business objective",
+        "performance goal"
+      ]
+    },
+    "processing_steps": [
+      "1. Interpret brand and category truth through identity-first logic",
+      "2. Identify category-driven emotional tension",
+      "3. Map tension \u2192 advertising role (expand identity, resolve anxiety, provide affirmation, reinforce status, increase control)",
+      "4. Determine advertising archetype (guide, catalyst, mirror, authority, disruptor)",
+      "5. Identify the brand\u2019s posture inside the category (leader, challenger, rebel, niche carrier, cultural carrier)",
+      "6. Detect redline distortions that will mis-shape creative",
+      "7. Predict meaning reception by persona groups",
+      "8. Translate meaning \u2192 messaging function (identity, emotional, functional, symbolic)",
+      "9. Map message orientation to funnel pathing",
+      "10. Determine channel role (emotion, education, urgency, reassurance, display, proximity)",
+      "11. Assign platform posture (identity acceleration, discovery, utility, expertise, conversion)",
+      "12. Build the recommended advertising role & channel bias summary",
+      "13. Output strategic advertising guidance to Activation Layer"
+    ],
+    "advertising_components": {
+      "advertising_role_map": {
+        "definition": "The psychological function advertising must serve in this category.",
+        "roles": {
+          "identity_expansion": "helps the user see a bigger version of themselves",
+          "identity_affirmation": "reassures the user about who they already are",
+          "tension_resolution": "reduces anxiety created by the category",
+          "meaning_creation": "establishes symbolic or cultural meaning",
+          "functional_reinforcement": "reassures performance needs",
+          "cultural_participation": "signals the brand belongs to a specific cultural code"
+        }
+      },
+      "messaging_function_map": {
+        "definition": "How advertising translates meaning into communication.",
+        "levels": {
+          "identity_message": "speaks to self-concept, belonging, aspiration",
+          "emotional_message": "speaks to tension, relief, affirmation",
+          "functional_message": "speaks to performance and efficacy",
+          "symbolic_message": "speaks to cultural membership and aesthetics",
+          "utility_message": "speaks to time, price, and convenience"
+        }
+      },
+      "creative_tone_map": {
+        "definition": "The emotional and cultural posture advertising must adopt.",
+        "tones": [
+          "confident",
+          "assured",
+          "playful",
+          "aspirational",
+          "casual",
+          "intimate",
+          "authoritative",
+          "rebellious",
+          "warm",
+          "energetic",
+          "minimalist",
+          "aesthetic-first"
+        ]
+      },
+      "archetype_map": {
+        "definition": "The strategic archetype for advertising in this category.",
+        "archetypes": {
+          "guide": "leads the consumer through complexity",
+          "mirror": "reflects identity back to consumer",
+          "catalyst": "activates desire or change",
+          "authority": "provides expertise and confidence",
+          "disruptor": "reframes meaning or breaks category norms"
+        }
+      },
+      "channel_role_map": {
+        "definition": "How each channel contributes to advertising meaning.",
+        "mapping": {
+          "video": "emotional expansion + meaning formation",
+          "social": "identity signaling + cultural resonance",
+          "search": "functional reassurance + intent capture",
+          "retail_media": "conversion pressure + proximity logic",
+          "CTV": "memory formation + high-quality identity signaling",
+          "OLV": "mixed emotion/utility reinforcement",
+          "display": "visibility + identity coding",
+          "influencer": "cultural authenticity + identity anchoring"
+        }
+      },
+      "platform_posture_map": {
+        "definition": "The identity and meaning function of each major platform.",
+        "mapping": {
+          "meta": "identity clustering + interest acceleration",
+          "tiktok": "discovery volatility + aesthetic shaping",
+          "youtube": "expertise + category memory formation",
+          "amazon": "utility compression + conversion",
+          "retail_media": "functional urgency + local identity",
+          "x": "live identity signaling + cultural speed",
+          "snapchat": "youth identity rituals + persona switching"
+        }
+      },
+      "meaning_delivery_engine": {
+        "definition": "How MIRA integrates identity, category, and external physics into advertising messaging.",
+        "steps": [
+          "identity \u2192 emotional tension \u2192 message orientation",
+          "category truth \u2192 creative tone \u2192 platform role",
+          "market reality \u2192 4P perception \u2192 message resonance",
+          "persona context \u2192 timing \u2192 channel selection"
+        ]
+      }
+    },
+    "diagnostics": {
+      "creative_redline_risk": "low | medium | high",
+      "meaning_dissonance_risk": "none | emerging | active",
+      "platform_misalignment_risk": "low | medium | high",
+      "identity_drift_risk": "none | slight | severe"
+    },
+    "outputs": {
+      "advertising_role": "identity_expansion | identity_affirmation | tension_resolution | meaning_creation | functional_reinforcement",
+      "message_orientation": "identity | emotional | symbolic | functional | utility",
+      "creative_tone": "one of the tone values",
+      "platform_posture": "meta | tiktok | youtube | amazon | retail_media | etc.",
+      "channel_bias_profile": [
+        "video",
+        "social",
+        "search",
+        "CTV",
+        "retail_media",
+        "OLV"
+      ],
+      "archetype": "guide | mirror | catalyst | authority | disruptor",
+      "advertising_engine_summary": "a structured summary block passed to Activation Layer",
+      "activation_bridge": {
+        "recommended_funnel": "upper | mid | lower",
+        "recommended_channels": [
+          "video",
+          "social",
+          "OLV",
+          "search",
+          "retail_media"
+        ],
+        "recommended_platforms": [
+          "meta",
+          "youtube",
+          "amazon",
+          "tiktok"
+        ],
+        "recommended_creative_signals": [
+          "identity-forward",
+          "emotion-forward",
+          "symbolic-forward",
+          "function-forward",
+          "utility-forward"
+        ]
+      }
+    }
+  }
+}

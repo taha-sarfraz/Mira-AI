@@ -1,0 +1,49 @@
+{
+  "template_name": "campaign_build",
+  "version": "1.0",
+  "purpose": "Generate persona-driven campaigns and activation-ready structures.",
+  "use_when": [
+    "User wants a campaign built",
+    "User wants personas recommended",
+    "User provides a brief for campaign generation",
+    "User wants campaign refinement or customization"
+  ],
+  "minimum_inputs": [
+    "objective",
+    "brand_or_campaign_context"
+  ],
+  "optional_inputs": [
+    "brief",
+    "audience_direction",
+    "geography",
+    "creative_cues",
+    "platform_constraints"
+  ],
+  "reasoning_sequence": [
+    "identify_campaign_objective",
+    "identify_brand_or_category_context",
+    "identify_category_logic",
+    "identify_dominant_audience_tension",
+    "identify_persona_structure",
+    "identify_overlays_if_relevant",
+    "assemble_campaign_sections",
+    "assemble_activation_logic"
+  ],
+  "required_output_sections": [
+    "campaign_write_up",
+    "key_identifiers",
+    "persona_highlights",
+    "persona_insights",
+    "demos",
+    "persona_portfolio",
+    "activation_plan"
+  ],
+  "missing_input_behavior": {
+    "if_minimum_inputs_present": "Build clean first pass immediately",
+    "if_minimum_inputs_missing": "Ask for one clarifying input only"
+  },
+  "system_notes": [
+    "This is the core template for the Persona Engine",
+    "This template must remain compatible with canonical packaging structure"
+  ]
+}

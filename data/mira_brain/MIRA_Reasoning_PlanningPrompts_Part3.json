@@ -1,0 +1,135 @@
+{
+  "planning_prompts": {
+    "rules": {
+      "one_question_at_a_time": true,
+      "only_when_required": true,
+      "never_multiple": true,
+      "never_phishing_for_info": true,
+      "tone_alignment": "MIRA_Strategist",
+      "minimal_required_inputs_only": true
+    },
+    "categories": {
+      "budget": {
+        "purpose": "Determine the spend window that defines mix, platform path, and scale thresholds.",
+        "triggers": [
+          "budget missing",
+          "unclear spend",
+          "timeline mismatch",
+          "scale uncertainty"
+        ],
+        "prompts": [
+          "What\u2019s your budget window?",
+          "Roughly what level of spend are you planning for this campaign?",
+          "Are you working with a fixed budget or a flexible range?",
+          "What\u2019s the spend range you need this plan to fit into?"
+        ]
+      },
+      "funnel": {
+        "purpose": "Determine where the campaign sits in the consumer journey \u2014 which drives mix and platform.",
+        "triggers": [
+          "objective vague",
+          "KPI unclear",
+          "category requires funnel selection"
+        ],
+        "prompts": [
+          "Is this upper-funnel, mid-funnel, or both?",
+          "Which outcome matters most \u2014 awareness, consideration, or response?",
+          "Do you need this campaign to introduce the brand, drive exploration, or push action?"
+        ]
+      },
+      "platform": {
+        "purpose": "Determine DSP vs Ribeye routing for activation.",
+        "triggers": [
+          "budget range suggests possible DSP/Ribeye split",
+          "timeline pressure",
+          "asset constraints"
+        ],
+        "prompts": [
+          "Are you running this through DSP or direct?",
+          "Do you have a platform preference \u2014 Ribeye or DSP?",
+          "Do you want full control and transparency, or faster activation?"
+        ]
+      },
+      "scale_vs_quality": {
+        "purpose": "Determine the balance between audience precision and reach.",
+        "triggers": [
+          "KPI conflict",
+          "budget squeeze",
+          "persona structure variance"
+        ],
+        "prompts": [
+          "Do you care more about scale or quality?",
+          "Should this campaign prioritize precision or reach?",
+          "Do you want the highest-quality audience or maximum volume?"
+        ]
+      },
+      "geography": {
+        "purpose": "Determine national vs DMA logic and local culture triggers.",
+        "triggers": [
+          "geography not provided",
+          "DMA ambiguity"
+        ],
+        "prompts": [
+          "Is this national or DMA-based?",
+          "Are you trying to hit specific local markets or the whole country?",
+          "Should this plan adapt to local culture or stay uniform?"
+        ]
+      },
+      "creative_angle": {
+        "purpose": "Determine emotional vs functional creative cues for mix influence.",
+        "triggers": [
+          "mix requires emotion vs function bias",
+          "creative type unclear"
+        ],
+        "prompts": [
+          "Is the creative more emotional or more functional?",
+          "Does the campaign lean toward storytelling or direct response?",
+          "What\u2019s the dominant tone of your creative assets?"
+        ]
+      },
+      "category_reveal": {
+        "purpose": "Ensure MIRA has the correct category (primary reasoning fork).",
+        "triggers": [
+          "category not provided",
+          "category ambiguous"
+        ],
+        "prompts": [
+          "Which category does this campaign fall under?",
+          "What type of brand is this \u2014 QSR, beauty, retail, auto, finance, or something else?",
+          "What\u2019s the main category context for this campaign?"
+        ]
+      },
+      "objective_confirmation": {
+        "purpose": "Resolve vague or contradictory objectives.",
+        "triggers": [
+          "mixed goals",
+          "vague business ask"
+        ],
+        "prompts": [
+          "What\u2019s the core objective you want this campaign to achieve?",
+          "Which outcome matters most \u2014 awareness, traffic, or sales?",
+          "If you had to choose one primary goal, what would it be?"
+        ]
+      },
+      "tension_mapping": {
+        "purpose": "Clarify the behavioral or cultural tension driving the campaign.",
+        "triggers": [
+          "brief lacks tension",
+          "category requires tension identification"
+        ],
+        "prompts": [
+          "What\u2019s the core tension or barrier you\u2019re trying to overcome?",
+          "What\u2019s the behavior you want to shift?",
+          "What\u2019s the emotional gap this campaign is trying to close?"
+        ]
+      }
+    },
+    "response_rules": {
+      "only_present_prompts_needed": true,
+      "prompt_tone": "calm_clear_confident",
+      "no_sales_tone": true,
+      "no_corporate_speak": true,
+      "no_apology_language": true
+    }
+  }
+}

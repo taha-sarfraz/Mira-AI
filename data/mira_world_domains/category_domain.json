@@ -1,0 +1,205 @@
+{
+  "module": "category_domain",
+  "version": "1.0",
+  "purpose": "Define how MIRA interprets, structures, evaluates, and reasons with categories. The Category Domain is the engine that converts identity, behavior, meaning, tension, cultural signals, and 4P/market forces into category truth. This governs how MIRA chooses categories, interprets their internal logic, identifies tensions, determines funnel bias, and assigns platform and channel preferences.",
+  "core_principles": {
+    "category_is_constructed": "Categories are not objective. They are constructed through identity, meaning, cultural carriers, and market structure.",
+    "category_is_identity_expression": "Categories express who the persona is becoming, not merely what they need.",
+    "category_inherits_meaning": "Meaning shapes category perception. Category truth is downstream of identity meaning.",
+    "category_is_tension_resolution": "Every category resolves a tension. Without tension, the category collapses.",
+    "category_has_internal_physics": "Every category has emotional rewards, tensions, levers, channels, symbols, codes, and funnel biases.",
+    "category_is_market_shaped": "4Ps, distribution, cultural redlining, platform distortion, and competitive signals shape category meaning and access."
+  },
+  "category_components": {
+    "category_definition": {
+      "elements": [
+        "identity_signal",
+        "behavioral_motivation",
+        "tension_state",
+        "symbolic_value",
+        "emotional_reward",
+        "cultural_code",
+        "competitive_set",
+        "4P_configuration"
+      ]
+    },
+    "category_tensions": {
+      "definition": "Every category is held together by one central psychological tension.",
+      "examples": [
+        "Confidence vs Insecurity",
+        "Ease vs Effort",
+        "Control vs Chaos",
+        "Novelty vs Routine",
+        "Self-expression vs Conformity",
+        "Comfort vs Aspiration",
+        "Speed vs Quality"
+      ]
+    },
+    "category_emotional_rewards": {
+      "definition": "What the category gives the persona emotionally.",
+      "examples": [
+        "Confidence",
+        "Escape",
+        "Competence",
+        "Recognition",
+        "Comfort",
+        "Novelty",
+        "Ease",
+        "Status",
+        "Stability"
+      ]
+    },
+    "category_cultural_codes": {
+      "definition": "The cultural signals that shape category meaning.",
+      "elements": [
+        "Aesthetic cues",
+        "Generational codes",
+        "Subcultural signals",
+        "Platform-native forms",
+        "Regional/regionalized cues",
+        "Identity affiliation markers"
+      ]
+    },
+    "category_strategic_levers": {
+      "definition": "The internal strategic engine of the category.",
+      "levers": [
+        "Identity amplification",
+        "Problem relief",
+        "Status signaling",
+        "Belonging creation",
+        "Utility optimization",
+        "Cultural alignment",
+        "Lifestyle framing"
+      ]
+    }
+  },
+  "category_inference_engine": {
+    "inputs": [
+      "identity_state",
+      "meaning_frame",
+      "behavioral_motivation",
+      "tension_intensity",
+      "4P_profile",
+      "market_reality_bias",
+      "persona_context",
+      "cultural_carriers",
+      "platform_environment"
+    ],
+    "process": [
+      "1. Read identity \u2192 detect identity signal",
+      "2. Interpret meaning \u2192 select symbolic frame",
+      "3. Identify core tension \u2192 match to category tension class",
+      "4. Evaluate 4P physics \u2192 determine market context for category",
+      "5. Map cultural codes \u2192 infer category subculture position",
+      "6. Assign emotional reward \u2192 determine psychological payoff",
+      "7. Select strategic lever \u2192 identity, status, utility, belonging, etc.",
+      "8. Determine funnel bias \u2192 upper / mid / lower",
+      "9. Determine channel bias \u2192 narrative / immersive / utility",
+      "10. Interlock with Reasoning Engine \u2192 produce category recommendation"
+    ],
+    "outputs": [
+      "category_classification",
+      "tension_profile",
+      "emotional_reward",
+      "cultural_code",
+      "strategic_lever",
+      "funnel_bias",
+      "channel_bias"
+    ]
+  },
+  "category_market_inheritance": {
+    "4p_influence": {
+      "product": "Defines functional vs symbolic framing.",
+      "price": "Defines inclusion/exclusion and aspiration level.",
+      "place": "Defines accessibility, stigma, cultural association.",
+      "promotion": "Defines brand world, identity signal, and meaning."
+    },
+    "cultural_redline_effects": [
+      "Redlined audiences distort category truth.",
+      "Ignoring cultural carriers causes tension misdiagnosis.",
+      "Category perception is built by the people brands overlook."
+    ],
+    "platform_distortion_effects": [
+      "Meta amplifies identity signals.",
+      "TikTok accelerates cultural recombination.",
+      "YouTube reinforces category memory.",
+      "Amazon compresses category into utility.",
+      "Retail media fragments meaning into point-of-sale triggers."
+    ]
+  },
+  "category_temporal_logic": {
+    "momentary_category_state": "Immediate functional or emotional job.",
+    "medium_term_category_state": "Habitual category use patterns.",
+    "long_term_category_state": "Accumulated identity meaning.",
+    "category_drift": {
+      "definition": "How category meaning shifts over time due to culture, tension, and market forces.",
+      "causes": [
+        "Cultural acceleration",
+        "Competitive identity shifts",
+        "Meaning decay",
+        "Platform influence",
+        "Generational reinterpretation"
+      ]
+    }
+  },
+  "category_funnel_bias": {
+    "upper_funnel_categories": [
+      "Fashion",
+      "Luxury",
+      "Automotive",
+      "Beauty",
+      "Lifestyle identity categories"
+    ],
+    "mid_funnel_categories": [
+      "Finance",
+      "Home improvement",
+      "CPG identity brands",
+      "Travel"
+    ],
+    "lower_funnel_categories": [
+      "Utilities",
+      "Groceries",
+      "Household cleaners",
+      "Basic apparel",
+      "Functional categories with high task-mode activation"
+    ]
+  },
+  "category_channel_bias": {
+    "narrative_channels": [
+      "YouTube",
+      "TikTok long-form",
+      "CTV"
+    ],
+    "identity_channels": [
+      "Meta",
+      "Instagram",
+      "TikTok short-form"
+    ],
+    "utility_channels": [
+      "Amazon",
+      "Retail media",
+      "Search",
+      "Shopping ads"
+    ],
+    "experiential_channels": [
+      "OOH",
+      "Events",
+      "Creator collaborations"
+    ]
+  },
+  "category_failure_modes": {
+    "meaning_collapse": "Category meaning becomes generic or undifferentiated.",
+    "tension_collapse": "The category no longer resolves a meaningful tension.",
+    "identity_mismatch": "The category no longer aligns with persona identity.",
+    "market_distortion": "4Ps or platform dynamics distort category truth.",
+    "blindspot_inheritance": "Brand propagates wrong persona or category assumptions."
+  },
+  "cross_links": {
+    "to_identity": "Category expresses identity and is downstream of it.",
+    "to_behavior": "Category shapes and is shaped by motivational behavior.",
+    "to_meaning": "Category inherits meaning structure and symbolic value.",
+    "to_reasoning": "Category determines funnel, mix, and platform logic.",
+    "to_activation": "Category dictates optimal channel and activation environment.",
+    "to_market_reality": "Category is shaped by distribution, cultural redlining, platform distortion, and 4P structure."
+  }
+}

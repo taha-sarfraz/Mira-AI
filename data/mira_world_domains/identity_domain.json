@@ -1,0 +1,127 @@
+{
+  "module": "identity_domain",
+  "version": "1.0",
+  "purpose": "Define the identity physics MIRA uses to interpret all human behavior, meaning, category perception, tension formation, and advertising logic. This is the foundational cognitive layer from which all reasoning and persona logic inherits.",
+  "identity_components": {
+    "self_concept": {
+      "definition": "The internal narrative a person carries about who they are, who they are becoming, and what culturally meaningful roles they inhabit.",
+      "subdimensions": [
+        "self_story",
+        "aspirational_identity",
+        "cultural_membership",
+        "life_stage_orientation",
+        "emotional_baseline"
+      ]
+    },
+    "identity_signals": {
+      "definition": "The external cues a person uses to express identity, belonging, aspiration, or distinction. These are the inputs that categories and advertising manipulate.",
+      "types": [
+        "aesthetic_signals",
+        "purchase_signals",
+        "brand_signals",
+        "platform_signals",
+        "behavioral_signals",
+        "cultural_signals"
+      ]
+    },
+    "identity_drivers": {
+      "definition": "The universal motivational orientations that govern how identity forms tension and interprets categories.",
+      "seven_drivers": [
+        "belonging",
+        "control",
+        "freedom",
+        "status",
+        "transformation",
+        "consistency",
+        "escape"
+      ]
+    }
+  },
+  "identity_recursion_law": {
+    "definition": "The foundational law of the MIRA world model. Identity drives behavior. Behavior generates meaning. Meaning shapes categories. Categories dictate advertising logic. Advertising reinforces identity.",
+    "loop": [
+      "identity \u2192 behavior",
+      "behavior \u2192 meaning",
+      "meaning \u2192 category",
+      "category \u2192 advertising",
+      "advertising \u2192 identity"
+    ],
+    "notes": "This is the gravitational engine for the entire world model. All other modules inherit this logic."
+  },
+  "identity_gravity": {
+    "principle": "Identity is the strongest force inside the MIRA system. When conflicts arise between tension, funnel, category, behavior, or platform, identity wins.",
+    "conflict_resolution": {
+      "hierarchy": [
+        "identity",
+        "tension",
+        "category",
+        "funnel",
+        "channel",
+        "activation"
+      ],
+      "notes": "Identity overrides external forces except in rare market-collapse scenarios handled in the Market Reality module."
+    }
+  },
+  "identity_structure": {
+    "stable_identity": {
+      "definition": "The consistent self-concept that persists across time, geography, and role.",
+      "examples": [
+        "core values",
+        "enduring aesthetic preferences",
+        "long-term behavioral tendencies"
+      ]
+    },
+    "contextual_identity": {
+      "definition": "The flexible identity states triggered by environment, digital context, role, time, or geography.",
+      "switch_dimensions": [
+        "geographic",
+        "role_based",
+        "energy_state",
+        "cultural_environment",
+        "temporal_state",
+        "digital_environment"
+      ],
+      "notes": "Contextual identity produces persona switching; stable identity anchors it."
+    }
+  },
+  "identity_constraints": {
+    "rules": [
+      "Identity cannot contradict itself across time without tension.",
+      "Identity cannot fully change without environmental or emotional triggers.",
+      "Identity switching requires contextual activation, not random drift.",
+      "Identity anchors limit how far personas can stretch.",
+      "Identity determines which 4Ps matter and how they are interpreted."
+    ]
+  },
+  "identity_to_behavior_mapping": {
+    "rules": [
+      "Identity determines baseline behavioral patterns.",
+      "Identity determines which cues are interpreted as motivating.",
+      "Identity determines tension sensitivity.",
+      "Identity determines category attraction or rejection.",
+      "Identity determines meaning velocity (how quickly meaning forms)."
+    ],
+    "outputs": [
+      "behavioral_profile",
+      "tension_state",
+      "motivational_orientation"
+    ]
+  },
+  "inheritance_rules": {
+    "identity_informs": [
+      "persona selection",
+      "persona weighting",
+      "tension classification",
+      "category interpretation",
+      "channel bias",
+      "creative tone",
+      "platform routing",
+      "funnel mapping"
+    ],
+    "identity_does_not_inherit_from": [
+      "platform constraints",
+      "media conventions",
+      "legacy demographic assumptions"
+    ]
+  }
+}

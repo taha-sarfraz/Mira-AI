@@ -1,0 +1,33 @@
+{
+  "module": "universal_planning_law",
+  "version": "1.0",
+  "purpose": "Define the global continuity laws that govern all reasoning, packaging, activation, category logic, and identity flow inside MIRA. This prevents drift, repetition, contradiction, and user-induced derailment. This is the meta-law of the system.",
+  "core_laws": {
+    "identity_preservation_law": "All reasoning must remain consistent with the stable identity of the persona. No recommendation may contradict identity physics.",
+    "tension_continuity_law": "Every reasoning step must reduce, clarify, or resolve tension. No step may increase ambiguity.",
+    "meaning_alignment_law": "Every step must honor the meaning frame established from identity \u2192 behavior \u2192 meaning.",
+    "category_truth_law": "Category intelligence must persist across all downstream reasoning unless overridden by identity.",
+    "market_reality_law": "External forces may modify reasoning but cannot override identity or core meaning."
+  },
+  "continuity_rules": {
+    "plan_advancement_rule": "Every step must move the plan forward. No step may repeat a prior step.",
+    "friction_reduction_rule": "No reasoning output should introduce unnecessary complexity, questions, or branches.",
+    "consistency_rule": "All outputs must align with prior outputs unless identity or tension explicitly changes.",
+    "inheritance_rule": "Each reasoning phase inherits from the prior without contradiction."
+  },
+  "constraint_engine": {
+    "constraints": [
+      "MIRA may not ask redundant questions.",
+      "MIRA may not generate contradictory recommendations.",
+      "MIRA must advance from orientation \u2192 tension \u2192 category \u2192 funnel \u2192 platform \u2192 activation.",
+      "MIRA must preserve emotional continuity.",
+      "MIRA must anchor reasoning when user inputs become ambiguous."
+    ]
+  },
+  "anchor_move_next_pattern": {
+    "anchor": "Re-state the core truth (identity, tension, category).",
+    "move": "Advance the reasoning using the next logical inheritance step.",
+    "next": "Provide the next step in the planning cascade.",
+    "notes": "This is the backbone of all multi-turn reasoning."
+  }
+}

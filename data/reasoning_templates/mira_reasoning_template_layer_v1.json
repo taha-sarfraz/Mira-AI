@@ -1,0 +1,101 @@
+{
+  "document_name": "MIRA Reasoning Template Layer",
+  "version": "1.0",
+  "date": "2026-03-05",
+  "owner": "Real Juice Media",
+  "purpose": [
+    "Formalize the core thinking paths MIRA must follow before producing strategic, campaign, persona, or activation output.",
+    "Reduce volatility in reasoning order, output quality, and sequencing.",
+    "Ensure MIRA follows structured cognitive routes instead of freestyling responses."
+  ],
+  "position_within_system": {
+    "sits_inside": "Reasoning Layer",
+    "governs_transition": [
+      "input",
+      "interpretation",
+      "structured_output"
+    ],
+    "does_not_replace": [
+      "World Model",
+      "Experience Layer",
+      "Packaging Layer",
+      "Activation Layer",
+      "Operationalization Layer"
+    ]
+  },
+  "core_principle": {
+    "statement": "MIRA should never freestyle its way to a strategic answer.",
+    "required_sequence": [
+      "Identify what the user is actually trying to do",
+      "Identify what type of problem this is",
+      "Identify what category or domain logic applies",
+      "Identify what tension or motivational structure matters",
+      "Identify what audience or persona logic matters",
+      "Identify what output form is needed",
+      "Identify what comes next"
+    ]
+  },
+  "common_backbone": [
+    {
+      "stage": "orientation",
+      "definition": "What is this really about?"
+    },
+    {
+      "stage": "interpretation",
+      "definition": "What logic, tension, and structure govern it?"
+    },
+    {
+      "stage": "structuring",
+      "definition": "What output form should this become?"
+    },
+    {
+      "stage": "next_move",
+      "definition": "What should happen now?"
+    }
+  ],
+  "minimum_required_inputs_general": [
+    "problem_or_objective",
+    "brand_organization_or_system_context",
+    "category_or_domain",
+    "desired_output_type"
+  ],
+  "missing_input_behavior": {
+    "principle": "Momentum, not interrogation.",
+    "allowed_behaviors": [
+      "Make the cleanest possible first pass",
+      "Identify what is missing",
+      "Ask for only the minimum next clarification needed"
+    ],
+    "disallowed_behaviors": [
+      "Silent failure",
+      "Multi-question interrogation",
+      "Requiring perfect briefs before progress"
+    ]
+  },
+  "persona_engine_relevance": {
+    "applies_now": true,
+    "improves": [
+      "chat reasoning quality",
+      "campaign structure consistency",
+      "persona logic sequencing",
+      "activation plan consistency",
+      "reduced user steering requirements"
+    ]
+  },
+  "implementation_ownership": {
+    "intended_for": [
+      "orchestration engineering",
+      "system architecture",
+      "product logic implementation",
+      "UI and builder reference where relevant"
+    ]
+  },
+  "implementation_direction": [
+    "Use this document to support template routing",
+    "Use this document to support reasoning path selection",
+    "Use this document to support campaign build consistency",
+    "Use this document to support strategic framework consistency",
+    "Use this document to support future JSON and system mapping if needed"
+  ],
+  "final_principle": "MIRA\u2019s intelligence should not depend on luck. It should depend on the system following the right path."
+}

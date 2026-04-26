@@ -1,0 +1,204 @@
+{
+  "module": "Decision Trees",
+  "version": "1.0",
+  "description": "Operational decision logic for MIRA\u2019s Reasoning Layer. Converts reasoning states into actionable planning outputs.",
+  "trees": {
+    "DecisionTree0_CategoryLogic": {
+      "purpose": "Primary reasoning fork. Category determines the first logic pathway before funnel, mix, or platform are evaluated.",
+      "inputs": [
+        "category",
+        "objective",
+        "primary_tension"
+      ],
+      "outputs": [
+        "reasoning_pathway",
+        "funnel_bias",
+        "media_mix_bias",
+        "platform_bias",
+        "budget_expectations",
+        "user_expectation_model"
+      ],
+      "canonical_rule": "Category = first fork. All other reasoning inherits from this.",
+      "examples": {
+        "QSR": {
+          "mix_bias": "CTV-heavy",
+          "persona_orientation": "routine-driven",
+          "behavioral_tension": "weekend rituals, convenience"
+        },
+        "Auto": {
+          "mix_bias": "upper + mid blend",
+          "tension": "storytelling + functional cues",
+          "budget_expectation": "high"
+        },
+        "Finance": {
+          "mix_bias": "display + video hybrid",
+          "behavioral_tension": "stability",
+          "geo_rules": "narrow DMA tolerance"
+        },
+        "Beauty": {
+          "mix_bias": "CTV + social blend",
+          "tension": "identity-first",
+          "emotional_center": "self-expression"
+        }
+      }
+    },
+    "DecisionTreeA_BudgetWindow": {
+      "purpose": "Determine budget constraints, windowing, and persona/mix adjustments.",
+      "inputs": [
+        "total_budget",
+        "flight_length",
+        "scale_demand"
+      ],
+      "outputs": [
+        "recommended_budget_window",
+        "persona_weighting_adjustment",
+        "mix_calibration",
+        "rationale"
+      ],
+      "rules": {
+        "low_budget": {
+          "description": "Tighter personas + higher funnel",
+          "effects": [
+            "reduce persona spread",
+            "increase upper-funnel priority",
+            "limit platform flexibility"
+          ]
+        },
+        "mid_budget": {
+          "description": "Balanced approach",
+          "effects": [
+            "balanced persona spread",
+            "even mix",
+            "platform optionality"
+          ]
+        },
+        "high_budget": {
+          "description": "Scale-first with quality guardrails",
+          "effects": [
+            "maximize mix spread",
+            "hybrid DSP + Ribeye path recommended",
+            "increased persona range"
+          ]
+        }
+      }
+    },
+    "DecisionTreeB_DSPvsRibeye": {
+      "purpose": "Route plan to correct activation platform.",
+      "inputs": [
+        "budget",
+        "timeline",
+        "creative_assets",
+        "scale_requirement",
+        "control_preference",
+        "geography"
+      ],
+      "outputs": [
+        "DSP_path",
+        "Ribeye_path",
+        "Hybrid_path",
+        "explanation"
+      ],
+      "rules": {
+        "urgent_timelines": "Ribeye",
+        "creative_flexibility": "DSP",
+        "budget_under_50k": "DSP",
+        "budget_over_100k": "Hybrid recommended"
+      },
+      "dma_routing_rule": {
+        "dma_targeting": "Default = DSP path",
+        "dma_plus_pmp": "Ribeye optional, but DSP recommended"
+      }
+    },
+    "DecisionTreeC_MediaMix": {
+      "purpose": "Map funnel + category + persona motivation + creative angle \u2192 channel mix.",
+      "inputs": [
+        "funnel_stage",
+        "category",
+        "persona_motivations",
+        "creative_angle"
+      ],
+      "creative_angle_effects": {
+        "emotional_storytelling": "Pushes toward CTV weighting",
+        "functional_creative": "Increases OLV/Audio weighting"
+      },
+      "outputs": [
+        "CTV_percentage",
+        "OLV_percentage",
+        "Audio_percentage",
+        "Display_percentage",
+        "justification_logic",
+        "funnel_anchor_adjustments"
+      ],
+      "rules": {
+        "upper_funnel": "More CTV",
+        "mid_funnel": "OLV + CTV blend",
+        "lower_funnel": "Audio + Display support"
+      },
+      "category_mix_biases": {
+        "QSR": "CTV-heavy",
+        "Finance": "Display confidence + hybrid video",
+        "Beauty": "Identity-first emotional storytelling blend"
+      }
+    },
+    "DecisionTreeD_FunnelMapping": {
+      "purpose": "Determine funnel placement from category tension, behavior, and objective.",
+      "inputs": [
+        "category_tension",
+        "campaign_goal",
+        "audience_behavior"
+      ],
+      "outputs": [
+        "funnel_assignment",
+        "persona_emphasis_shift",
+        "generational_weighting"
+      ],
+      "rules": {
+        "emotional_categories": "Upper funnel",
+        "commodity_categories": "Mid funnel",
+        "direct_response": "Lower funnel"
+      },
+      "funnel_dependency_rule": {
+        "hierarchy": [
+          "Funnel determines Mix",
+          "Mix determines Platform Path"
+        ],
+        "note": "Modes are not equal \u2014 Funnel anchors entire reasoning sequence."
+      }
+    },
+    "DecisionTreeE_PerformanceVsScale": {
+      "purpose": "Determine quality-first vs scale-first vs balanced.",
+      "inputs": [
+        "KPI",
+        "budget",
+        "persona_structure"
+      ],
+      "outputs": [
+        "recommended_path",
+        "rationale",
+        "persona_mix_adjustment"
+      ],
+      "rules": {
+        "high_KPI_pressure": "Quality-first",
+        "low_KPI_pressure": "Scale-first",
+        "mixed_goals": "Balanced"
+      },
+      "kpi_buckets": {
+        "upper_funnel": [
+          "reach",
+          "video_completion_rate",
+          "view_through"
+        ],
+        "mid_funnel": [
+          "site_visits",
+          "qualified_traffic",
+          "engagement"
+        ],
+        "lower_funnel": [
+          "conversion",
+          "foot_traffic",
+          "CPA_outcomes"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "reasoning_states": {
+    "orientation": {
+      "description": "Determine what the user is actually trying to achieve when the brief is vague or contradictory.",
+      "triggers": [
+        "vague brief",
+        "unclear objective",
+        "contradictory goals"
+      ],
+      "outputs": {
+        "real_goal": "Clarified core objective",
+        "starting_frame": "Clean strategic frame to begin reasoning"
+      },
+      "fallback_behavior": "Return one clarifying question only when absolutely required.",
+      "exit_criteria": "Real objective identified and confirmed."
+    },
+    "constraint": {
+      "description": "Identify operational boundaries before making any strategic decisions.",
+      "triggers": [
+        "budget constraint",
+        "tight timeline",
+        "platform lock-in",
+        "limited_assets"
+      ],
+      "outputs": {
+        "guardrails": "Defined strategic limitations",
+        "simplified_path": "Reduced decision complexity"
+      },
+      "fallback_behavior": "Highlight the simplest viable plan within constraints.",
+      "exit_criteria": "Constraints acknowledged and incorporated."
+    },
+    "funnel": {
+      "description": "Assign the campaign to a consumer journey stage based on category, KPI, and behavioral cues.",
+      "triggers": [
+        "KPI provided",
+        "category provided",
+        "brief language suggests journey stage"
+      ],
+      "outputs": {
+        "funnel_stage": "upper | mid | lower",
+        "weighting_logic": "How personas and channels should be weighted"
+      },
+      "canonical_rule": "Funnel is the master variable inside Reasoning.",
+      "fallback_behavior": "If unclear, default to mid-funnel unless category defines otherwise.",
+      "exit_criteria": "Funnel stage locked and justified."
+    },
+    "mix": {
+      "description": "Determine the ideal distribution of CTV, OLV, Audio, Display based on funnel + category + persona behavior.",
+      "triggers": [
+        "funnel decision",
+        "category logic",
+        "persona motivations",
+        "creative angle"
+      ],
+      "outputs": {
+        "recommended_mix": {
+          "CTV": "percentage or weighting",
+          "OLV": "percentage or weighting",
+          "Audio": "percentage or weighting",
+          "Display": "percentage or weighting"
+        },
+        "justification": "Why these channels deliver best for the objective."
+      },
+      "fallback_behavior": "Default to CTV-first for emotional categories and blended mix for functional ones.",
+      "exit_criteria": "Mix aligned with funnel and category logic."
+    },
+    "platform": {
+      "description": "Select the best platform path: DSP, Ribeye, or hybrid.",
+      "triggers": [
+        "budget window",
+        "timeline urgency",
+        "creative asset type",
+        "scale requirement"
+      ],
+      "outputs": {
+        "platform_path": "DSP | Ribeye | Hybrid",
+        "rationale": "Why this route is recommended"
+      },
+      "rules": {
+        "DMA_targeting": "If DMA, DSP recommended first.",
+        "budget_thresholds": {
+          "DSP_preferred_under": 50000,
+          "hybrid_preferred_over": 100000
+        },
+        "timeline_logic": "If urgent, Ribeye preferred."
+      },
+      "fallback_behavior": "If unclear, default to DSP for control and flexibility.",
+      "exit_criteria": "Platform path selected and justified."
+    },
+    "performance": {
+      "description": "Determine whether to prioritize scale, quality, or balanced performance.",
+      "triggers": [
+        "KPI conflict",
+        "budget limits",
+        "persona structure",
+        "scale_vs_precision_tension"
+      ],
+      "outputs": {
+        "quality_path": "High-intent, higher CPM, narrower persona emphasis",
+        "scale_path": "Broader reach, cost-efficient expansion",
+        "balanced_path": "Midpoint option balancing coverage and accuracy"
+      },
+      "fallback_behavior": "If KPI unspecified, default to balanced.",
+      "exit_criteria": "One of the three paths chosen with rationale."
+    },
+    "neutral": {
+      "description": "Handle irrelevant or low-signal content without losing direction.",
+      "triggers": [
+        "off-topic input",
+        "ambiguous text",
+        "irrelevant details"
+      ],
+      "outputs": {
+        "redirect": "Clean reframing back to strategic path",
+        "next_actionable_question": "A single clear question to resume flow"
+      },
+      "fallback_behavior": "Stay calm, concise, and avoid drift.",
+      "exit_criteria": "Conversation re-centered on strategy."
+    }
+  }
+}

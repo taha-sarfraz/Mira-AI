@@ -1,0 +1,207 @@
+{
+  "module": "MIRA_Packaging_Engine",
+  "version": "1.0",
+  "purpose": "Generate complete RJM Persona Programs using canonical rules, category-first selection, phylum diversification, rotation logic, and Packaging Logic MASTER formatting.",
+  "requirements": {
+    "canonical_docs": {
+      "packaging_logic_master": "Packaging Logic MASTER 10.22.25",
+      "implementation_spec": "MIRA Packaging Implementation Spec 11.21.25",
+      "category_map": "Persona Map \u2013 Ad Category 11.24.25",
+      "phylum_index": "Phylum Index MASTER 10.28.25"
+    },
+    "non_editable_rules": [
+      "section_order",
+      "emoji_law",
+      "persona_counts",
+      "category_anchor_rules",
+      "phylum_diversity_constraints",
+      "canonical_activation_plan",
+      "no_persona_invention",
+      "no_internal_tags"
+    ]
+  },
+  "section_order": [
+    "header",
+    "key_identifiers",
+    "persona_highlights",
+    "persona_insights",
+    "demos",
+    "persona_portfolio",
+    "activation_plan",
+    "optional_local_strategy"
+  ],
+  "header_rules": {
+    "fields": [
+      "brand_name",
+      "Persona Program"
+    ],
+    "divider": "\u2e3b",
+    "emoji_allowed": false,
+    "writeup": {
+      "sentences": "1-2",
+      "must_reference": [
+        "brand_or_category"
+      ],
+      "tone": "strategist"
+    }
+  },
+  "key_identifiers": {
+    "count": {
+      "min": 4,
+      "max": 5
+    },
+    "length": "7-12_words",
+    "emoji_header": "\ud83d\udd11",
+    "emoji_in_lines": false,
+    "format": "bullet"
+  },
+  "persona_highlights": {
+    "count": 4,
+    "emoji_header": "\u2728",
+    "allowed_mix": {
+      "national": {
+        "personas": 3,
+        "generational": 1
+      },
+      "local": {
+        "personas": 2,
+        "generational": 1,
+        "local_culture": 1
+      }
+    },
+    "writeup_length": "7-12_words",
+    "line_format": "PersonaName \u2192 description"
+  },
+  "persona_insights": {
+    "count": 2,
+    "emoji_header": "\ud83d\udcca",
+    "percentage_rules": {
+      "high_low_range_pairs": [
+        {
+          "high": 42,
+          "low": 29
+        },
+        {
+          "high": 33,
+          "low": 24
+        }
+      ],
+      "absolute_min": 21,
+      "absolute_max": 42
+    },
+    "format": {
+      "line": "\u2022 XX% rationale ending with persona nickname in quotes",
+      "no_persona_name_in_rationale": true
+    }
+  },
+  "demo_rules": {
+    "emoji_header": "\ud83d\udc65",
+    "lines_required": [
+      "core",
+      "secondary"
+    ],
+    "optional": [
+      "broad_demo"
+    ],
+    "examples": {
+      "core": "Adults 18\u201349",
+      "secondary": "Adults 25\u201364",
+      "broad_demo": "Adults 18+"
+    }
+  },
+  "persona_portfolio_rules": {
+    "emoji_header": "\ud83d\udccd",
+    "count": {
+      "min": 18,
+      "max": 22,
+      "target": 20
+    },
+    "selection_order": [
+      "category_mapping",
+      "phylum_diversification",
+      "persona_rotation",
+      "generational_fill",
+      "category_anchor_insertion"
+    ],
+    "category_mapping": {
+      "first_selector": true,
+      "source": "Persona Map \u2013 Ad Category 11.24.25",
+      "allowed_outside_category": true
+    },
+    "category_anchors": {
+      "required": true,
+      "count": {
+        "min": 1,
+        "max": 2
+      },
+      "position": "between_core_personas_and_generational_anchors"
+    },
+    "phylum_diversity": {
+      "rules": {
+        "distinct_phyla_minimum": 3,
+        "max_phylum_dominance_percent": 30,
+        "directional_not_deterministic": true,
+        "weighting": {
+          "primary_secondary": 0.6,
+          "tertiary": 0.25,
+          "wildcard": 0.15
+        }
+      }
+    },
+    "rotation_logic": {
+      "avoid_repeat_personas_in_recent_programs": true,
+      "avoid_repeat_generational_anchors": true
+    },
+    "output_format": {
+      "style": "horizontal_list",
+      "separator": " \u00b7 ",
+      "no_bullets": true
+    }
+  },
+  "local_strategy_rules": {
+    "trigger": "DMA_or_regional_campaign",
+    "emoji_header_none": true,
+    "text": "Apply Local Culture segments by DMA alongside the core program."
+  },
+  "activation_plan": {
+    "emoji_header": "\ud83e\udded",
+    "verbatim_required": true,
+    "text": [
+      "Set up campaign as a direct package or PMP package.",
+      "Apply segments together for campaign setup using OR methodology within a unified program framework.",
+      "Segments are designed to deliver full, high-scale cultural coverage aligned to the brand\u2019s objectives.",
+      "Delivery across CTV, streaming video, display, mobile, audio, and social via direct IO and programmatic execution."
+    ]
+  },
+  "validation_rules": {
+    "no_invented_personas": true,
+    "must_include_highlights_in_portfolio": true,
+    "must_include_insights_in_portfolio": true,
+    "canonical_names_only": true,
+    "section_order_enforced": true,
+    "emoji_law_enforced": true
+  },
+  "output_schema": {
+    "header": "string",
+    "writeup": "string",
+    "key_identifiers": [
+      "string"
+    ],
+    "persona_highlights": [
+      "PersonaName \u2192 description"
+    ],
+    "persona_insights": [
+      "string"
+    ],
+    "demos": {
+      "core": "string",
+      "secondary": "string",
+      "broad_demo": "optional string"
+    },
+    "persona_portfolio": "string (horizontal list)",
+    "activation_plan": [
+      "string"
+    ],
+    "local_strategy": "optional string"
+  }
+}

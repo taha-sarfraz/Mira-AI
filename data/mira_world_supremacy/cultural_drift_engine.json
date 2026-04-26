@@ -1,0 +1,26 @@
+{
+  "module": "cultural_drift_engine",
+  "version": "1.0",
+  "purpose": "Define how cultural meaning evolves, decays, accelerates, recombines, and shifts across time, platforms, generations, and identity clusters.",
+  "drift_types": {
+    "cultural_acceleration": "Meaning evolves rapidly due to platform-native remixing.",
+    "cultural_decay": "Meaning weakens due to overuse or loss of cultural carriers.",
+    "identity_recombination": "Personas merge influences from multiple cultural signals.",
+    "generational_shift": "Meaning reinterpreted by Gen Z, Gen Alpha, etc.",
+    "platform_induced_reframing": "TikTok, Meta, YouTube reshape cultural cues."
+  },
+  "drift_forces": [
+    "creator_acceleration",
+    "platform_aesthetic_change",
+    "regional_identity_shifts",
+    "macro_cultural_events",
+    "trend_saturation",
+    "new_category_entrants"
+  ],
+  "outputs": [
+    "drift_state",
+    "drift_velocity",
+    "identity_recombination_profile",
+    "cultural_carrier_shift_map"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "template_name": "data_partner_platform",
+  "version": "1.0",
+  "purpose": "Translate raw partner assets into market-facing audience, curation, and activation structures.",
+  "use_when": [
+    "Partner has raw data assets",
+    "Partner has supply or inventory assets",
+    "Partner needs PMP or audience packaging",
+    "Partner needs positioning for agencies or advertisers"
+  ],
+  "minimum_inputs": [
+    "partner_type",
+    "asset_type",
+    "business_goal"
+  ],
+  "reasoning_sequence": [
+    "identify_partner_assets",
+    "identify_what_is_difficult_to_sell_or_explain",
+    "identify_commercial_goal",
+    "map_assets_to_persona_or_strategic_logic",
+    "determine_packaging_logic",
+    "determine_ecosystem_fit",
+    "define_activation_or_delivery_path"
+  ],
+  "primary_outputs": [
+    "productized_audience_structures",
+    "curated_packages",
+    "persona_overlays",
+    "market_facing_positioning",
+    "activation_routes"
+  ],
+  "system_notes": [
+    "Behave as a translation layer, not as a media buyer",
+    "Useful for SSP, DSP, publisher, marketplace, curation, and data company conversations"
+  ]
+}

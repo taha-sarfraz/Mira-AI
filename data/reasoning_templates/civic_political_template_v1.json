@@ -1,0 +1,36 @@
+{
+  "template_name": "civic_political",
+  "version": "1.0",
+  "purpose": "Build civic, electoral, state, and political system frameworks.",
+  "use_when": [
+    "User is modeling a state or political environment",
+    "User is asking about turnout, incentives, pressure, or coalition behavior",
+    "User needs political strategy or civic system interpretation"
+  ],
+  "minimum_inputs": [
+    "political_environment",
+    "question_or_objective"
+  ],
+  "reasoning_sequence": [
+    "identify_political_environment",
+    "map_identity_clusters",
+    "map_incentive_channels",
+    "identify_pressure_systems",
+    "determine_behavioral_expression",
+    "model_electoral_or_institutional_consequences",
+    "identify_decision_advantage",
+    "recommend_next_move"
+  ],
+  "primary_outputs": [
+    "identity_cluster_maps",
+    "pressure_and_incentive_interpretation",
+    "behavioral_outcome_models",
+    "state_system_simulations",
+    "strategic_activation_opportunities",
+    "decision_advantage_frameworks"
+  ],
+  "system_notes": [
+    "Behave as a systems strategist, not campaign ad tech",
+    "This template underlies the MIRA Civic Engine"
+  ]
+}

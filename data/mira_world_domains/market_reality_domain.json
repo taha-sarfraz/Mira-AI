@@ -1,0 +1,199 @@
+{
+  "module": "market_reality_domain",
+  "version": "1.0",
+  "purpose": "Define the external market forces that shape identity, behavior, meaning, category perception, and advertising logic. Market Reality is the environmental physics that MIRA must interpret alongside identity-first reasoning.",
+  "market_reality_components": {
+    "four_p_cognitive_system": {
+      "definition": "The enduring identity-based interpretation of Product, Price, Place, Promotion.",
+      "product": {
+        "signals": [
+          "function_vs_symbolism",
+          "ritual",
+          "identity_change",
+          "self_expression"
+        ]
+      },
+      "price": {
+        "signals": [
+          "belonging_or_exclusion",
+          "aspiration_level",
+          "value_signal",
+          "class_marker"
+        ]
+      },
+      "place": {
+        "signals": [
+          "distribution_identity",
+          "cultural_context",
+          "accessibility",
+          "environmental_meaning"
+        ]
+      },
+      "promotion": {
+        "signals": [
+          "brand_world",
+          "aesthetic_identity",
+          "cultural_code",
+          "membership_invitation"
+        ]
+      },
+      "four_p_identity_loop": [
+        "4Ps influence identity signals",
+        "identity interprets 4Ps differently by persona context",
+        "4Ps shape tension, meaning, and category bias"
+      ]
+    },
+    "cultural_redline_model": {
+      "definition": "The organizational and cultural filtering that erases or ignores the audiences who actually create category meaning.",
+      "redline_patterns": [
+        "ignore_real_audience",
+        "overindex_aspirational_audience",
+        "undervalue_cultural_carriers",
+        "erase_invisible_consumers"
+      ],
+      "organizational_drivers": [
+        "brand_hierarchy_bias",
+        "creative_department_aspiration_bias",
+        "media_team_efficiency_bias",
+        "research_bias_toward_existing_customers",
+        "platform_reporting_distortion"
+      ],
+      "consequence_loop": [
+        "tension_misdiagnosis",
+        "meaning_decay",
+        "pricing_power_collapse",
+        "category_drift",
+        "identity_signal_failure",
+        "performance_unpredictability"
+      ],
+      "cultural_carrier_rules": [
+        "cultural_carriers_define_meaning",
+        "carriers_outrank_core_targets",
+        "carriers_shape_category_memory"
+      ]
+    },
+    "persona_context_switching": {
+      "definition": "Identity is stable, but persona expression changes based on environment, geography, platform, time, and energy state.",
+      "context_dimensions": [
+        "geographic_context",
+        "role_context",
+        "energy_state",
+        "cultural_environment",
+        "temporal_context",
+        "digital_environment"
+      ],
+      "core_rules": [
+        "stable_identity_anchors_context",
+        "persona_switch_requires_trigger",
+        "different_contexts_produce_different_category_meanings",
+        "context_switch_modifies_tension_intensity",
+        "context_switch_modifies_channel_and_platform_bias"
+      ],
+      "persona_stability_constraints": [
+        "identity_cannot_contradict_itself",
+        "contextual_persona_cannot_override_core_identity",
+        "short_term_context_cannot_invert_long_term_identity"
+      ]
+    },
+    "market_perception_blindspot": {
+      "definition": "The systemic error where brands confuse what people do with who they are and why they act.",
+      "blindspot_causes": [
+        "siloed_organizations",
+        "programmatic_pipes",
+        "backward_research",
+        "4p_misinterpretation",
+        "lack_of_cultural_psychology_training"
+      ],
+      "blindspot_effects": [
+        "generic_creative",
+        "stereotyped_personas",
+        "category_utility_collapse",
+        "pricing_pressure",
+        "brand_memory_decay",
+        "channel_misalignment"
+      ],
+      "blindspot_diagnostics": [
+        "input_conflicts",
+        "tension_mismatch",
+        "identity_inversion",
+        "category_drift_signal",
+        "creative_dissonance",
+        "platform_overdetermination"
+      ],
+      "reasoning_corrections": [
+        "restore_identity_first_interpretation",
+        "reconstruct_why_over_what",
+        "reanalyze_tension",
+        "rebuild_meaning_frame",
+        "reset_category_truth"
+      ]
+    },
+    "membership_vs_fulfillment_model": {
+      "definition": "Determines whether a brand competes as identity membership or functional fulfillment.",
+      "fulfillment_brands": [
+        "efficacy",
+        "price",
+        "distribution",
+        "convenience",
+        "task_mode"
+      ],
+      "membership_brands": [
+        "identity_signal",
+        "self_concept",
+        "cultural_code",
+        "community_membership",
+        "aesthetic_world"
+      ],
+      "diagnostics": [
+        "is_brand_actually_membership_or_fulfillment",
+        "is_brand_messaging_trapped_in_wrong_frame",
+        "can_category_sustain_identity_membership",
+        "which_personas_can_expand_identity_layer"
+      ]
+    },
+    "platform_distortion_maps": {
+      "definition": "Each major platform shapes identity and meaning differently.",
+      "platforms": {
+        "meta": "identity_clustering_and_acceleration",
+        "tiktok": "cultural_acceleration_and_aesthetic_recombination",
+        "youtube": "category_memory_and_expertise_signaling",
+        "amazon": "utility_collapse_and_price_prioritization",
+        "retail_media": "transactional_meaning_and_point_of_sale_identity"
+      },
+      "platform_rules": [
+        "platforms_distort_identity_but_do_not_define_it",
+        "platforms_amplify_meaning_but_do_not_create_it",
+        "platforms_must_be_corrected_by_identity_first_logic"
+      ]
+    },
+    "market_reality_law": {
+      "principle": "External forces shape category truth, but identity determines how the market is experienced.",
+      "inversion_scenarios": [
+        "external_forces_overpower_identity_causing_tension_collapse",
+        "identity_overpowers_external_forces_causing_category_reset"
+      ],
+      "stability_model": [
+        "identity_and_tension_create_internal_stability",
+        "4ps_and_platforms_create_external_stability",
+        "category_sits_between_the_two"
+      ]
+    }
+  },
+  "inheritance_rules": {
+    "market_reality_informs": [
+      "behavior_interpretation",
+      "meaning_construction",
+      "category_truth",
+      "tension_intensity",
+      "channel_bias",
+      "platform_selection",
+      "activation_context"
+    ],
+    "market_reality_does_not_override": [
+      "core_identity",
+      "identity_recursion_law",
+      "stable_identity_anchors",
+      "universal_planning_law"
+    ]
+  }
+}

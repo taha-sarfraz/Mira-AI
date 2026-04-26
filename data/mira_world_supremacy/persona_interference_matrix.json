@@ -1,0 +1,29 @@
+{
+  "module": "persona_interference_matrix",
+  "version": "1.0",
+  "purpose": "Define how personas interact within category, tension, and meaning systems\u2014dominance, friction, synergy, and blend viability. Supports Packaging, Reasoning, and Activation.",
+  "interference_types": {
+    "dominance": "One persona overrides another due to identity strength or tension intensity.",
+    "friction": "Two personas conflict, causing meaning or tension misalignment.",
+    "synergy": "Two personas amplify each other, increasing meaning or identity coherence.",
+    "neutral": "Personas coexist without modifying each other."
+  },
+  "blend_viability_rules": {
+    "viable": "Personas share tension class, emotional cadence, or category reward.",
+    "conditionally_viable": "Personas align only under specific category contexts.",
+    "non_viable": "Personas violate identity coherence or meaning logic."
+  },
+  "dominance_rules": {
+    "identity_strength": "Stronger identity persona dominates.",
+    "tension_intensity": "Persona with higher tension overrides.",
+    "context_priority": "Contextual persona dominates momentary reasoning.",
+    "category_fit": "Persona aligned with category tension dominates."
+  },
+  "outputs": [
+    "dominance_profile",
+    "friction_profile",
+    "synergy_profile",
+    "blend_viability",
+    "dominant_persona"
+  ]
+}

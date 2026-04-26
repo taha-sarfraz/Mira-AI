@@ -1,0 +1,33 @@
+{
+  "template_name": "local_regional",
+  "version": "1.0",
+  "purpose": "Apply geographic reasoning where local or regional variation materially changes the strategy.",
+  "use_when": [
+    "Geography is central to the problem",
+    "DMA targeting matters",
+    "City or regional identity matters",
+    "Local business context is core to the ask"
+  ],
+  "minimum_inputs": [
+    "location",
+    "objective"
+  ],
+  "reasoning_sequence": [
+    "identify_geography",
+    "determine_local_relevance",
+    "determine_whether_local_culture_is_additive_or_central",
+    "map_local_identity_and_behavior",
+    "translate_to_local_audience_structure_or_strategic_framing",
+    "determine_activation_or_positioning_implications"
+  ],
+  "primary_outputs": [
+    "local_audience_logic",
+    "regional_overlays",
+    "local_strategy",
+    "dma_activation_recommendations"
+  ],
+  "system_notes": [
+    "Supports both advertising and broader strategic work",
+    "Use only when geography is a first-order variable"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "module": "motivational_driver_crossmap",
+  "version": "1.0",
+  "purpose": "Define how the seven universal drivers (belonging, control, freedom, status, transformation, consistency, escape) influence category, meaning, channel, platform, and activation.",
+  "drivers": {
+    "belonging": {
+      "category_bias": "Community-driven categories",
+      "channel_bias": [
+        "social",
+        "creator"
+      ],
+      "platform_bias": [
+        "Meta",
+        "TikTok"
+      ],
+      "activation_logic": "identity expansion"
+    },
+    "control": {
+      "category_bias": "Finance, planning, home improvement",
+      "channel_bias": [
+        "search",
+        "YouTube"
+      ],
+      "platform_bias": [
+        "Google",
+        "YouTube"
+      ],
+      "activation_logic": "certainty reinforcement"
+    },
+    "freedom": {
+      "category_bias": "Travel, mobility, lifestyle",
+      "channel_bias": [
+        "video",
+        "CTV"
+      ],
+      "platform_bias": [
+        "YouTube",
+        "TikTok"
+      ],
+      "activation_logic": "escape and movement"
+    },
+    "status": {
+      "category_bias": "Luxury, auto, fashion",
+      "channel_bias": [
+        "premium_video"
+      ],
+      "platform_bias": [
+        "YouTube",
+        "Instagram"
+      ],
+      "activation_logic": "recognition seeking"
+    },
+    "transformation": {
+      "category_bias": "Beauty, fitness, self-improvement",
+      "channel_bias": [
+        "video",
+        "creator"
+      ],
+      "platform_bias": [
+        "TikTok"
+      ],
+      "activation_logic": "identity evolution"
+    },
+    "consistency": {
+      "category_bias": "CPG, utility categories",
+      "channel_bias": [
+        "retail_media"
+      ],
+      "platform_bias": [
+        "Amazon"
+      ],
+      "activation_logic": "habit reinforcement"
+    },
+    "escape": {
+      "category_bias": "Entertainment, QSR, indulgence",
+      "channel_bias": [
+        "social_video"
+      ],
+      "platform_bias": [
+        "TikTok"
+      ],
+      "activation_logic": "relief and novelty"
+    }
+  }
+}
